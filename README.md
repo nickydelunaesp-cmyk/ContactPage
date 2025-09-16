@@ -2,13 +2,13 @@
 
 ---
 
-- Nombre: 
-- Número de Control:
+- Nombre: Kennia Nicole De luna Esparza
+- Número de Control: 22151234
 
 ---
 
 ## 📌 Descripción
-
+En esta tarea se realizó un cuadro para que se puedan comunicar con alguien en base a su información
 
 
 ---
@@ -26,4 +26,4 @@ Deploy: [LINK](http://yomidev.github.io/newsletter/)
 ---
 
 ## 📝 Reflexión
-(Escribe aquí unas líneas sobre lo que aprendiste, las dificultades que tuviste y cómo las solucionaste)
+No tuve muchos problemas ya que agregue cosas que vi en clase y en las tareas anteriores
