@@ -21,7 +21,7 @@ En esta tarea se realizó un cuadro para que se puedan comunicar con alguien en 
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub: [Pega aquí tu enlace]  
+Repositorio en GitHub: [[Pega aquí tu enlace]  ](https://github.com/nickydelunaesp-cmyk/ContactPage)
 Deploy: [LINK](http://yomidev.github.io/newsletter/)
 ---
 
