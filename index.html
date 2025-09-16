@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+    <title>Contact Page</title>
+  </head>
+  <body>
+    <main class="contact-container">
+      <img src="resources/Logo.svg" alt="Logo Contacto" class="icon" />
+
+      <h1>Contact Sales</h1>
+      <p>
+        Interested in our business pricing?<br />
+        Fill out the form to view details and we’ll contact you as soon as possible.
+      </p>
+
+      <form>
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Company Email" required />
+
+        <select required>
+          <option selected disabled>Company Size</option>
+          <option value="small">1-10 employees</option>
+          <option value="medium">50-100 employees</option>
+          <option value="large">100+ employees</option>
+        </select>
+
+        <input type="text" placeholder="Subject" required />
+
+        <textarea placeholder="Message" rows="4" required></textarea>
+
+        <button type="submit">Contact Sales</button>
+      </form>
+    </main>
+
+    <div class="author-info">Coded by <a href="#">Kennia</a></div>
+  </body>
+</html>
